@@ -17,4 +17,5 @@ A full game engine made for my 2019 Capstone project. It is written in C/C++ wit
 *This software falls under the MIT license
 
 Copyright (c) 2019 Garrett Courtney
+
 If you use it please give credit
