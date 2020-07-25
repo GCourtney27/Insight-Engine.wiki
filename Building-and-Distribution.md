@@ -1,8 +1,8 @@
-# Build Configurations
-There are four build configurations. Their details are listed here.
-
 # Querying for standalone builds
 To check if in standalone builds (Launchable through the binary in the build directory) use the engine defined macro `IE_IS_STANDALONE`.
+
+# Build Configurations
+There are four build configurations. Their details are listed here.
 
 ## Debug
 * For engine development use this to place breakpoints and run from the code editor. 
