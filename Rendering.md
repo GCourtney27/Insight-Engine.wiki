@@ -9,4 +9,4 @@ To Query the currently active API call `Renderer::GetAPI()`. This is useful when
 Navigate to the menu bar and under the _Graphics_ submenu choose _Renderer_/_Direct3D 11_ or _Direct3D 12_. Restart the engine for your changes to take effect.
 
 # The Geometry Manager
-To render models on screen it must be registered with the geometry manager first. The `StaticMeshComponent` for the Actor will take care of this for you. To register a model, call: `GeometryManager::RegisterModel(<StrongModelPtr>);` `StrongModelPtr` being a shred pointer a model instance.
+To render models on screen it must be registered with the geometry manager first. The `StaticMeshComponent` for the Actor will take care of this for you. To register a model, call: `GeometryManager::RegisterModel(<StrongModelPtr>);` Where `StrongModelPtr` is a shared pointer a model instance.
