@@ -1,5 +1,8 @@
-# Querying for standalone builds
-To check if in standalone builds (Launchable through the binary in the build directory) use the engine defined macro `IE_IS_STANDALONE`.
+# Utility Macros
+* `MACRO_TO_STRING(macro)` - Stringifies the macro provided to it. Useful when making directories out of build config macros
+* `IE_BUILD_DIR` - Expands to the currently active build directory.
+* `IE_BUILD_CONFIG` - Expands to the currently active build configuration of the project. The same name as the folder used to build too for the currently active configuration in the _Bin_ folder.
+* `IE_IS_STANDALONE` - Defined if the project is currently in a configuration that allows launching from the executable.
 
 # Build Configurations
 There are four build configurations. Their details are listed here.
