@@ -1,5 +1,5 @@
 # The Texture Cache
-Each scene has a dedicated folder with a `Resources.json` file. Contained in this file is a `Textures` array that holds information about all textures in the scene. All textures for a scene are parsed and stored in the texture manager. Each texture in the `Resource.json` is given a unique id with the `ID` field. This is to prevent duplications of textures in memory from two objects that share the same map.
+Each scene has a dedicated folder with a `Resources.json` file. Contained in this file is a `Textures` array that holds information about all textures in the scene. All textures for a scene are parsed and stored in the texture manager. Each texture in the `Resource.json` is given a unique id with the `ID` field. This is to prevent duplications of textures in memory from two objects that share the same texture map.
 
 ### Texture Cache Example
 Notice in `Actors.json` for an object with a static mesh component, there is no file path for the texture. Instead, the value is an ID that correlates to a texture id in the `Resource.json` file. When a material is loaded for the static mesh, the ID used to call `TextureManager::GetTextureByID(<ID>, <TextureType>)` and a StrongTexturePtr (std::shared_ptr<Texture>) to the texture is returned. From there you can bind it to the pipeline or do any other operations on it.
