@@ -1,0 +1,2 @@
+# Model Rendering
+To render models on screen it must be registered with the geometry manager first. The `StaticMeshComponent` for the Actor will take care of this for you. To register a model, call: `GeometryManager::RegisterModel(<StrongModelPtr>);` Where `StrongModelPtr` is a shared pointer a model instance.
