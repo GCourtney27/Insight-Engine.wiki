@@ -10,5 +10,5 @@ The texture cache in `Resource.json` organizes textures in a way to make it easi
 * ID - The unique id of this texture. This will be the same for `*MapID` field the material section of the `StaticMeshComponent` in the `Actors.json` file.
 * Filepath - The _Asset_ directory relative file path in the _project directory_ to the textures location on disk. Ex) Insight Projects/MyProjectName/Assets/Textures/CoolTexture.png
 * Type - The type of texture this texture is. 
-> hi
-> there
+> hi <br />
+> there <br />
