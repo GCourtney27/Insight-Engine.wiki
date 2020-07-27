@@ -2,7 +2,7 @@
 Originally written in 10 weeks, Insight is a full game engine made for my 2019 Capstone project. It is written in C/C++ with DirectX 11 being the driver for graphics. A demo of the work done during this time can be found [here](https://www.youtube.com/watch?v=48_5aoXeIpg).
 
 ### Post-Capstone
-Insight has received numerous updates such as a togglable DirectX 12 renderer (also supports deferred shading), Mono C# scripting scene graph, additional post-processing, and much more.
+Insight has received numerous updates such as a togglable DirectX 12 renderer with deferred shading, Mono C# scripting, scene graph, additional post-processing, and much more.
 
 **World Editor**
 * Quickly add new Actors, update transforms, and adjust components in real-time without having to close the engine and recompile. ImGui is being used to provide quick window docking and display information for Actors.
