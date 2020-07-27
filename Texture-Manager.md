@@ -1,5 +1,5 @@
 # The Texture Cache
-## Header: `Insight/Systems/Managers/Texture_Manager.h`
+### Header: `Insight/Systems/Managers/Texture_Manager.h`
 Each scene has a dedicated folder with a `Resources.json` file. Contained in this file is a `Textures` array that holds information about all textures in the scene. All textures for a scene are parsed and stored in the texture manager. Each texture in the `Resource.json` is given a unique id with the `ID` field. This is to prevent duplications of textures in memory from two objects that share the same texture map.
 
 ### Texture Cache Example
