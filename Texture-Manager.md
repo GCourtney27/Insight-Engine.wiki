@@ -9,6 +9,9 @@ The texture cache in `Resource.json` organizes textures in a way to make it easi
 * Name - The name of the texture to be displayed in the editor.
 * ID - The unique id of this texture. This will be the same for `*MapID` field the material section of the `StaticMeshComponent` in the `Actors.json` file.
 * Filepath - The _Asset_ directory relative file path in the _project directory_ to the textures location on disk. Ex) Insight Projects/MyProjectName/Assets/Textures/CoolTexture.png
-* Type - The type of texture this texture is. 
-> hi <br />
-> there <br />
+* Type - The type of texture this texture is. There are 4 different texture types to comply with Physically-Based materials. They are: Albedo, Normal, Roughness, Metallic, and AO  
+> 0 - Albedo Texture, also correlates to the `ALBEDO` `eTextureType` enum <br />
+> 1 - Normal Texture, also correlates to the `NORMAL` `eTextureType` enum <br />
+> 2 - Roughness Texture, also correlates to the `ROUGHNESS` `eTextureType` enum <br />
+> 3 - Metallic Texture, also correlates to the `METALLIC` `eTextureType` enum <br />
+> 4 - Ambient Occlusion Texture, also correlates to the `AO` `eTextureType` enum <br />
