@@ -6,5 +6,6 @@ Notice in `Actors.json` for an object with a static mesh component, there is no 
 
 ### Textures Organization in the Texture Cache
 The texture cache in `Resource.json` organizes textures in a way to make it easier for the JSON runtime parser to interpret.
-* Name - The name of the texture to be displayed in the editor
-* ID - The unique id of this texture. This will be the same for `*MapID` field the material section of the `StaticMeshComponent` in the `Actors.json` file
+* Name - The name of the texture to be displayed in the editor.
+* ID - The unique id of this texture. This will be the same for `*MapID` field the material section of the `StaticMeshComponent` in the `Actors.json` file.
+* Filepath - The _Asset_ directory relative file path in the _project directory_ to the textures location on disk. Ex) MyProjectName/Assets/Textures/CoolTexture.png
