@@ -1,4 +1,5 @@
 # Scene class
+## Header: `Insight/Core/Scene/Scene.h`
 The scene is owned by the game layer and is the container for everything in the world during the simulation.
 
 # JSON Parsing
