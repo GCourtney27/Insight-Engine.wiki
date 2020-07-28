@@ -10,7 +10,7 @@ A view target is a virtual camera that can be placed in the scene. Since there c
 
 ## class APlayerCharacter
 - Base class: AActor.h <br />
-The player character is the controllable actor the player uses when playing the game. When spawned, the camera will be attached to the player character.
+The player character is the controllable actor the player uses when playing the game. When spawned, the camera will be attached to the player character. There can only be one player character in the scene at any given time. To get the player character call `APlayerCharacter::Get()`
 
 ## APlayerStart
 - Base class: AActor.h <br />
