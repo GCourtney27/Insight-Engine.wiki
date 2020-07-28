@@ -1,3 +1,7 @@
+## class SceneNode
+- Base class: None
+The base class for any actor to be placed in the scene and use the scene graph hierarchy. Contains a list of all children attached to it and a pointer to its parent. Scene root will always have a null parent pointer.
+
 ## class AActor
 - Base class: SceneNode.h <br />
 The base class for an entity to be placed in the scene. Derives from SceneComponent that allows for placement in the scene graph.
