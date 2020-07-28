@@ -1,5 +1,5 @@
 ## class AActor
-- Base class: SceneNode.h
+- Base class: SceneNode.h <br />
 The base class for an entity to be placed in the scene. Derives from SceneComponent that allows for placement in the scene graph.
 
 ## class ACamera
