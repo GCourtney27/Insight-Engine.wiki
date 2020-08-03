@@ -9,9 +9,9 @@ To Query the currently active API call `Renderer::GetAPI()`. This is useful when
 Navigate to the menu bar and under the _Graphics_ submenu choose _Renderer_/_Direct3D 11_ or _Direct3D 12_. Restart the engine for your changes to take effect. To manually change the rendering API, navigate to your project directory inside "Insight Projects/YourProjectName/" open "PROFSAVE.ini" and change the `TargetAPI` field to an enum value that correlates to `Renderer::eTargetRenderAPI`.
 
 ## Render Passes
-Insight has 5 main render passes that compose the final image on screen. 
-1. Geometry Pass - All objects are rendered in the pass that are not transparent. Their materials must comply with the physically-based PBR shading pipeline.
-2. Deferred Light Pass - Where the main lighting for the scene takes place. Also where Image-based lighting is applied.
-3. Sky Pass - The skybox is applied to the light pass result buffer. As an optimization, this step is done last after the deferred light pass but before the transparency pass and fills in the gaps that geometry isn't covering to reduce overdraw.
-4. Transperancy Pass - All translucent or semi-translucent materials that require subsurface scattering are rendered this pass.
-5. Post-Process Combine Pass - Where that main image is sampled and applied to a acreen space quad for presentation. Any post-process effects such as vignette or film grain are applied here as well.
+Insight has 5 main render passes that compose the final image on the screen. 
+1. **Geometry Pass** - All objects are rendered in this pass that are not transparent. Their materials must comply with the physically-based PBR shading pipeline (Albedo, Normal, Metallic, Roughness, Ambient Occlusion). If any texture maps are missing during this pass, default values are applied and adjustable in the editor.
+2. **Deferred Light Pass** - Where the main lighting for the scene takes place. Image-based lighting, gamma correction, and HDR tone mapping are also applied here.
+3. **Sky Pass** - The skybox is applied to the light pass result buffer. As an optimization, this step is done after the deferred light pass but before the transparency pass and fills in the gaps that geometry isn't covering to reduce overdraw.
+4. **Transparency Pass** - All translucent or semi-translucent materials that require subsurface scattering are rendered here.
+5. **Post-Process Combine Pass** - Where that main image is sampled and applied to a screen-space quad for presentation. Any post-process effects such as vignette or film grain are applied here as well.
