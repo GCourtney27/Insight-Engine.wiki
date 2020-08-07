@@ -17,4 +17,6 @@ Insight has 5 main render passes that compose the final image on the screen.
 5. **Post-Process Combine Pass** - Where that main image is sampled and applied to a screen-space quad for presentation. Any post-process effects such as vignette or film grain are applied here as well.
 
 ## Hot Reloading Shaders
-You can reload shaders at runtime by running the application in release mode or running without the debugger. Navigate to the main menu bar and choose "Graphics/Reload Shaders" to recompile the deferred, forward, and post-effects pass shaders.
+You can reload shaders at runtime by running the application in release mode or running without the debugger. Navigate to the main menu bar and choose _Graphics/Reload Shaders_ to recompile the deferred, forward, and post-effects pass shaders. Note: Shader reloading is not currently supported for Raytrace shaders.<br />
+**Implementation details** <br />
+* Upon pressing the _Graphics/Reload Shaders_ button, a shader to reload event is dispatched to the renderer and `OnShaderReload` is invoked which calls the active API context's `OnShaderReload_Impl`. `OnShaderReload_Impl` is overridden in the active rendering context (Direct3D11Context or Direct3D12Context) to initiate shader reloading.
