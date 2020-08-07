@@ -15,3 +15,6 @@ Insight has 5 main render passes that compose the final image on the screen.
 3. **Sky Pass** - The skybox is applied to the light pass result buffer. As an optimization, this step is done after the deferred light pass but before the transparency pass and fills in the gaps that geometry isn't covering to reduce overdraw.
 4. **Transparency Pass** - All translucent or semi-translucent materials that require subsurface scattering are rendered here.
 5. **Post-Process Combine Pass** - Where that main image is sampled and applied to a screen-space quad for presentation. Any post-process effects such as vignette or film grain are applied here as well.
+
+## Hot Reloading Shaders
+You can reload shaders at runtime by running the application in release mode or running without the debugger. Navigate to the main menu bar and choose "Graphics/Reload Shaders" to recompile the deferred, forward, and post-effects pass shaders.
