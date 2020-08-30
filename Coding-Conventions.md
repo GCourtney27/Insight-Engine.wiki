@@ -14,7 +14,7 @@ Ex) pPointer = NULL; BAD <br />
     pPointer = nullptr; GOOD <br />
 
 ### Class Member Variables <br />
-Always add a 'm_*' to new member variables. Use 'm_p*' for pointer variables; add the asterisk (*) to the end of the type. <br />
+Always add a 'm_*' to new member variables. Use 'm_p*' for pointer variables; add the asterisk to the end of the type. <br />
 Ex) float m_SomeValue; <br />
 Ex) MyClass* m_pMyPointer; <br />
 
