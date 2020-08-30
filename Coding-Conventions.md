@@ -4,7 +4,7 @@ Avoid extensive if statement use. <br />
 Avoid polling as much as possible. Prefer event callbacks. <br />
 
 # C++
-## Syntax
+### Syntax
 Prefer pascal case for naming variables and classes. <br />
 Ex) class MyClass : public BaseClass <br />
 Ex) int LocalVar; <br />
@@ -16,12 +16,13 @@ Avoid using 'NULL' for initializing pointer types. <br />
 Ex) pPointer = NULL; BAD <br />
     pPointer = nullptr; GOOD <br />
 ### Blocks and Scopes
-Loops and conditionals should have their beginning curly brace on the same line as the statements.
+Loops, conditionals, and namespaces should have their beginning curly brace on the same line as the statements.
 Ex) if (a > b) { <-- Brace on the same line <br />
 Ex) for (;;) { <-- Brace on the same line <br />
-Methods and class scopes are an exception. Place the beginning curly brace on the next line
+Ex) namespace Insight { <-- Brace on the same line  <br />
+Methods and class scopes are an exception. Place the beginning curly brace on the next line. <br />
 
-## Files
+## Source Files
 Like all other files (See "File Organization" section) C++ source files should follow the same pascal with underscore between words convention.  <br />
 Ex) Some_Source_File.h <br />
 Ex) Some_Source_File.cpp <br />
